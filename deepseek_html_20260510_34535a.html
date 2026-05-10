@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>100 سبب لترك المسيحية · اللاهوت والناسوت</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f7f3eb;
+      font-family: 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+      line-height: 1.7;
+      color: #2e241f;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+
+    .page-wrapper {
+      max-width: 880px;
+      width: 100%;
+      background: rgba(255, 251, 245, 0.9);
+      backdrop-filter: blur(18px);
+      border-radius: 2.8rem;
+      padding: 2.2rem 2.5rem;
+      box-shadow: 0 25px 50px -10px rgba(0,0,0,0.15);
+      border: 1px solid rgba(180, 140, 100, 0.25);
+      margin: 1rem 0;
+    }
+
+    .site-banner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 2.8rem;
+      background: #f1e7d6;
+      border-radius: 100px;
+      padding: 0.8rem 2rem;
+      transition: all 0.25s ease;
+      border: 1px solid #b39264;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 6px 14px rgba(130, 70, 30, 0.1);
+      cursor: pointer;
+    }
+
+    .site-banner:hover {
+      background: #e7d7bc;
+      transform: scale(1.02);
+      border-color: #7a5c3e;
+    }
+
+    .banner-text {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #4f2f1a;
+      margin-left: 0.5rem;
+    }
+
+    .banner-icon {
+      font-size: 2rem;
+      margin-left: 0.6rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      text-align: center;
+      color: #5e3a22;
+      margin-bottom: 2rem;
+      font-weight: 800;
+      border-bottom: 3px dashed #c9a87c;
+      padding-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #3e2c1c;
+      margin: 2.2rem 0 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h2::before {
+      content: "✧";
+      color: #b0834b;
+      font-size: 2rem;
+    }
+
+    .question-block {
+      background: #fffaf2;
+      padding: 1.8rem 2rem;
+      border-radius: 2rem;
+      margin: 1.8rem 0;
+      border-right: 6px solid #b57a4a;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.05);
+    }
+
+    .highlight {
+      background: linear-gradient(120deg, #f9e7cf 0%, #f9e7cf 40%);
+      font-weight: 700;
+      padding: 0.2rem 0.4rem;
+      border-radius: 6px;
+    }
+
+    .bible-ref {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: #f4ede3;
+      padding: 1rem 1.5rem;
+      border-radius: 1.5rem;
+      margin: 1.2rem 0;
+      font-style: italic;
+      border-right: 4px solid #946f42;
+      color: #2b2b2b;
+    }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 1.8rem 0;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 1.8rem;
+      padding: 1.5rem;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.07);
+      border: 1px solid #ddc7a8;
+    }
+
+    .card h3 {
+      color: #774f2c;
+      margin-bottom: 0.8rem;
+      font-size: 1.4rem;
+    }
+
+    hr {
+      border: 1px solid #dccbb2;
+      margin: 2rem 0 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .page-wrapper {
+        padding: 1.5rem;
+      }
+      .comparison {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* تنسيق صفحة 404 الوهمية */
+    .error-fullpage {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #f8f6f2;
+      z-index: 9999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #3b2e21;
+      text-align: center;
+    }
+
+    .error-code {
+      font-size: 7rem;
+      font-weight: 800;
+      color: #c49a6c;
+      line-height: 1;
+    }
+
+    .error-msg {
+      font-size: 2rem;
+      margin: 1.2rem 0 0.8rem;
+    }
+
+    .error-desc {
+      font-size: 1.1rem;
+      max-width: 480px;
+      color: #6b5d50;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- الشعار الذي يؤدي إلى صفحة 404 خادعة -->
+    <div class="site-banner" id="logoTrigger">
+      <span class="banner-icon">⛪❌</span>
+      <span class="banner-text">100 سبب لترك المسيحية</span>
+    </div>
+
+    <h1>اللاهوت والناسوت : بين العقيدة والمنطق</h1>
+
+    <p style="font-size:1.2rem; text-align:center; color:#4e3b2a;">
+      حوار عقلي هادئ يتناول الإشكالية العميقة : هل مات الإله حقاً أم أن الفداء فقد معناه؟
+    </p>
+
+    <!-- القسم الأول: شرح المعتقد المسيحي -->
+    <h2>١. ماذا تقول الكنيسة عن اللاهوت والناسوت؟</h2>
+    <p>
+      بحسب قانون الإيمان المسيحي (مجمع خلقيدونية ٤٥١م)، يُعتقد أن يسوع المسيح له <span class="highlight">طبيعتان كاملتان</span> : طبيعة إلهية (لاهوت) وطبيعة بشرية (ناسوت)، متحدتان في أقنوم واحد "بدون اختلاط ولا تغيير ولا انقسام ولا انفصال". الفكرة أن <strong>اللاهوت لم يتحول إلى جسد</strong>، بل اتحد بالناسوت اتحادًا أقنوميًا. هذا هو الأساس الذي تُبنى عليه عقيدة الفداء : الإله نفسه هو من افتدى البشرية.
+    </p>
+
+    <div class="bible-ref">
+      📖 “فَإِنَّهُ فِيهِ يَحِلُّ كُلُّ مِلْءِ اللاَّهُوتِ جَسَدِيًّا.” (كولوسي 2: 9) <br>
+      📖 “اَلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا.” (يوحنا 1: 14)
+    </div>
+
+    <!-- القسم الثاني: التناقض المنطقي -->
+    <h2>٢. المأزق العقلي : انفصل أم لم ينفصل؟</h2>
+    <div class="question-block">
+      <p style="font-weight:700; font-size:1.2rem;">⚡ لنطرح السؤال بهدوء :</p>
+      <p>
+        لو كان <strong>اللاهوت انفصل عن الناسوت</strong> لحظة الصلب (أي ترك الجسد)، ففي هذه الحالة <span class="highlight">لا يوجد فداء إلهي</span>، لأن الذي مات هو مجرد إنسان عادي، وليس الله. تصبح التضحية بشرية بحتة، وهذا يناقض جوهر العقيدة أن "الله افتدى الكنيسة بدمه" (أعمال الرسل 20: 28).
+      </p>
+      <p style="margin-top:1.2rem;">
+        ولو كان <strong>اللاهوت لم ينفصل</strong>، وظل متحداً بالناسوت أثناء الآلام والموت، فهنا نواجه السؤال الأصعب : <span class="highlight">من الذي كان يتألم بالضبط؟</span> هل تألم اللاهوت أم الناسوت فقط؟
+      </p>
+    </div>
+
+    <!-- القسم الثالث: رد الكنيسة والرد المضاد -->
+    <h2>٣. دفاع الكنيسة: "اللاهوت لم يتألم... الجسد وحده تألم"</h2>
+    <p>
+      تجيب الكنيسة تقليدياً : إن الطبيعة الإلهية <strong>غير قابلة للألم</strong> (لا تتأثر بالعذاب)؛ لأن الله في جوهره غير محدود ولا ينفعل. الناسوت (الجسد البشري) هو الذي اختبر الألم الجسدي والنفسي والموت. ويقولون إن الاتحاد الأقنومي جعل <em>الشخص</em> الواحد يختبر الموت بحسب ناسوته، بينما بقي اللاهوت غير منفصل وغير متألم.
+    </p>
+
+    <div class="question-block" style="border-right-color: #b33a2e;">
+      <p style="font-weight:700; font-size:1.2rem;">🔍 لكن هنا ينهار التصور :</p>
+      <p>
+        إذا كان <strong>اللاهوت غير متألم</strong> مطلقاً، والجسد وحده هو الذي تألم ومات، فنحن أمام <span class="highlight">فداء بمجرد جسد بشري</span>، وليس "فداءً ربانيًا" كما يُروَّج. أي أن الثمن المدفوع على الصليب هو دم إنسان، وليس دم الإله. هذا يجعل الفداء المسيحي لا يختلف جوهرياً عن أية تضحية بشرية، وتنهار فكرة "الله الفادي".
+      </p>
+      <p style="margin-top:1rem;">
+        أما لو قلنا إن <strong>اللاهوت تألم فعلاً</strong> (لأن الشخص واحد ولا يمكن تجزئة الشعور)، فهذا يعني أن <span class="highlight">الإله يتألم وينفعل ويموت</span>. فأي إله هذا الذي يموت؟ الإله الحقيقي هو الحي الذي لا يموت، والتألم من صفات المخلوقات الناقصة. بهذا تصبح الألوهية متناقضة مع مفهوم الكمال المطلق.
+      </p>
+    </div>
+
+    <p style="font-size:1.3rem; font-weight:bold; color:#862f1f; text-align:center;">
+      إذن المعادلة المنطقية : <br>
+      • لاهوت لم يتألم ← فداء بشري غير إلهي. <br>
+      • لاهوت تألم ← إله متغير ضعيف لا يستحق الألوهية.
+    </p>
+
+    <!-- القسم الرابع: أدلة علمية ومنطقية + مقارنة بالإسلام -->
+    <h2>٤. ماذا يقول العلم والمنطق؟ وماذا عن الإسلام؟</h2>
+    <div class="comparison">
+      <div class="card">
+        <h3>🔬 منظور علمي وفلسفي</h3>
+        <p>
+          الألم ظاهرة بيولوجية عصبية تحتاج إلى جهاز عصبي ومستقبلات حسية. القول بأن <strong>طبيعة إلهية غير مادية</strong> تتألم يتعارض مع أبسط مفاهيم العلم، لأن الألم عملية فيزيولوجية مرتبطة بالجسد. الصراخ "إلهي إلهي لماذا تركتني؟" يعبر عن انفصال نفسي وشعور بالتخلي، وهو ما يتنافى مع فكرة الاتحاد الكامل غير المنفصل. العلماء يدركون أن الوعي والألم مرتبطان بالدماغ البشري، لذلك أي محاولة لنسب الألم للاهوت هي غير قابلة للقياس وتقع في مشكلة فلسفية.
+        </p>
+      </div>
+      <div class="card">
+        <h3>☪️ المقارنة مع الإسلام</h3>
+        <p>
+          في الإسلام، المسيح عيسى عليه السلام <strong>نبي عظيم ورسول</strong>، وليس إلهاً ولا ابناً لله. يقول القرآن بوضوح : <span class="highlight">"وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ"</span> (النساء 157). يرفع الإسلام مكانة المسيح وينزه الخالق عن الحلول في الأرحام، وعن الألم، وعن الموت. الله في الإسلام أحد صمد، لا يلد ولا يولد، ولا يحتاج إلى فداء دموي ليغفر؛ بل <span class="highlight">يغفر لمن يشاء برحمته</span>. هذا التصور يحافظ على كمال الله المطلق، وفي نفس الوقت يكرم المسيح كبشر اصطفاه الله.
+        </p>
+      </div>
+    </div>
+
+    <div class="bible-ref">
+      📖 يقارن الإسلام : "لَّقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ هُوَ الْمَسِيحُ ابْنُ مَرْيَمَ" (المائدة 72) <br>
+      📖 ويؤكد : "إِنَّ مَثَلَ عِيسَىٰ عِندَ اللَّهِ كَمَثَلِ آدَمَ ۖ خَلَقَهُ مِن تُرَابٍ" (آل عمران 59)
+    </div>
+
+    <!-- قسم إضافي: استشهاد بالكتاب المقدس نفسه -->
+    <h2>٥. شهادة الكتاب المقدس على التفاوت</h2>
+    <p>
+      النصوص الكتابية نفسها تُظهر تمايزاً بين اللاهوت والناسوت بشكل يثير التساؤل:
+    </p>
+    <ul style="list-style-type:'❖  '; padding-right:1.8rem; font-size:1.1rem;">
+      <li>"أَبِي أَعْظَمُ مِنِّي" (يوحنا 14: 28) — إن كانا واحداً في الجوهر، فكيف يكون الآب أعظم؟</li>
+      <li>"وَلَكِنْ لَيْسَ كَمَا أُرِيدُ أَنَا بَلْ كَمَا تُرِيدُ أَنْتَ" (متى 26: 39) — إرادتان مختلفتان في الشخص الواحد؟</li>
+      <li>"إِلَهِي إِلَهِي لِمَاذَا تَرَكْتَنِي؟" (متى 27: 46) — صرخة انفصال واضح، فكيف يتخلى الإله عن نفسه؟</li>
+    </ul>
+    <p style="margin-top:1rem;">
+      هذه الشواهد تؤكد أن يسوع التاريخي كان يعي تماماً محدوديته البشرية، ولو كان لاهوتاً متحداً بالناسوت اتحاداً كاملاً لاستحال هذا الشعور بالانفصال. العالم اللاهوتي المعاصر ريموند براون أشار إلى أن صرخة التخلي تُعتبر من أكثر المقاطع إحراجاً للاهوتيين عند تفسير الاتحاد الأقنومي.
+    </p>
+
+    <!-- خلاصة تغلق السؤال -->
+    <h2>٦. إغلاق السؤال : لا فداء إلهياً في الحالتين</h2>
+    <div style="background:#fbe9d8; border-radius:2rem; padding:1.8rem; margin-top:1.5rem;">
+      <p style="font-size:1.2rem;">
+        خلاصة عقلية واضحة : إذا كان اللاهوت <strong>انفصل</strong> فالفداء بشري محض، وإذا <strong>لم ينفصل</strong> وتألم اللاهوت نكون أمام إله متألم مائت (وهذا يناقض الألوهية)، وإذا <strong>لم ينفصل واللاهوت لم يتألم</strong> فهذا يعني أن الثمن مجرد جسد إنسان عادي، وليس تضحية إلهية. 
+      </p>
+      <p style="font-weight:bold; margin-top:1rem; color:#4f2d19;">
+        وهكذا، من كل جانب، يثبت أن عقيدة "الله الذي يموت فداءً" لا تصمد أمام التحليل المنطقي. بينما يقدم الإسلام نموذجاً يكرم الله وينزهه، ويكرم المسيح نبياً رسولاً دون أن يخلط الخالق بالمخلوق.
+      </p>
+    </div>
+
+  </div><!-- نهاية page-wrapper -->
+
+  <!-- صفحة 404 الوهمية (غير مكشوفة) -->
+  <div id="fake404" class="error-fullpage">
+    <div class="error-code">404</div>
+    <div class="error-msg">الصفحة غير موجودة</div>
+    <div class="error-desc">عذراً، الصفحة التي تبحث عنها قد تكون حُذفت أو لم تعد متوفرة.</div>
+  </div>
+
+  <script>
+    (function() {
+      const logoTarget = document.getElementById('logoTrigger');
+      const errorPage = document.getElementById('fake404');
+
+      if (logoTarget && errorPage) {
+        logoTarget.addEventListener('click', function(e) {
+          e.preventDefault();
+          errorPage.style.display = 'flex';
+          // تعطيل التمرير خلف الـ overlay
+          document.body.style.overflow = 'hidden';
+        });
+
+        // الرجوع للخلف عند استخدام زر الرجوع في المتصفح (إخفاء الـ overlay)
+        window.addEventListener('popstate', function() {
+          if (errorPage.style.display === 'flex') {
+            errorPage.style.display = 'none';
+            document.body.style.overflow = '';
+          }
+        });
+
+        // عند عرض الـ overlay نضغط history.pushState لتسجيل حالة حتى يعمل زر الرجوع
+        const originalClick = logoTarget.onclick;
+        logoTarget.addEventListener('click', function() {
+          history.pushState({ fake404: true }, '', window.location.href);
+        });
+
+        // إخفاء الـ overlay إذا حاول المستخدم الرجوع يدوياً
+        window.addEventListener('popstate', function(e) {
+          if (e.state && e.state.fake404) {
+            // البقاء على نفس الصفحة لكن نخفي الـ 404
+            errorPage.style.display = 'none';
+            document.body.style.overflow = '';
+          }
+        });
+
+        // عند الضغط على زر الرجوع الفعلي، نتعامل مع الحدث
+        // ونمنع الـ overlay من الظهور مرة أخرى إلا بضغطة جديدة
+      }
+    })();
+  </script>
+</body>
+</html>
